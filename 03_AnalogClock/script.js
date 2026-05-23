@@ -1,10 +1,11 @@
-let hr = document.getElementById("hour")
-let min = document.getElementById("min")
-let secs = document.getElementById("secs")
+let hr = document.getElementById('hour');
+let min = document.getElementById('min');
+let sec = document.getElementById('sec');
 
 function displayTime() {
     let date = new Date();
 
+    // Getting hour, mins, secs from date
     let hh = date.getHours();
     let mm = date.getMinutes();
     let ss = date.getSeconds();
@@ -15,6 +16,8 @@ function displayTime() {
 
     hr.style.transform = `rotate(${hRotation}deg)`;
     min.style.transform = `rotate(${mRotation}deg)`;
-    secs.style.transform = `rotate(${sRotation}deg)`;
+    sec.style.transform = `rotate(${sRotation}deg)`;
+
 }
+
 setInterval(displayTime, 1000);
